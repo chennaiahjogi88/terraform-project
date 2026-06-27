@@ -3,7 +3,7 @@ variable "aws_region" {
 }
 
 variable "instance_type" {
-  default = "c5d.xlarge"
+  default = "t3.micro"
 }
 
 variable "key_name" {}

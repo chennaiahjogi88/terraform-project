@@ -33,7 +33,7 @@ resource "aws_security_group" "devops_sg" {
 
 resource "aws_instance" "server" {
 
-  ami           = "ami-024ebedf48d280810"
+  ami           = "ami-0199ac7c9fbf9ed83"
   instance_type = var.instance_type
   key_name      = var.key_name
 
